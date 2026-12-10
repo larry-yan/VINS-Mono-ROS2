@@ -1,0 +1,15 @@
+*~
+*.rviz
+!config/vins_euroc_rviz.rviz
+!config/ar_demo_rviz.rviz
+ex_calib_result.yaml
+vins_result.csv
+simulation.launch
+simulation/
+data_generator/
+iphone.launch
+iphone/
+A3_rs/
+A3_rs.launch
+test/
+test.launch

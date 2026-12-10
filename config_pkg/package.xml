@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>config_pkg</name>
+  <version>0.0.0</version>
+  <description>Shared VINS-Mono calibration, visualization and loop closure assets.</description>
+  <maintainer email="db@todo.todo">db</maintainer>
+  <license>GPL-3.0-only</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
