@@ -10,6 +10,11 @@
 
 [figures](/F:/VINS-Mono-Learning-master/figures) 里有节点图、话题图和绘图源码
 
+## 数据集网盘链接
+
+通过网盘分享的文件：tumvi_corridor4_ros2.zip
+链接: https://pan.baidu.com/s/1mHqoMSsB6dLIVVNi1dXNQw?pwd=cb7m 提取码: cb7m 
+
 ## ROS 2 Jazzy 启动
 
 此版本以 Ubuntu 24.04 和 ROS 2 Jazzy 为目标，使用 `ament_cmake`、OpenCV 4 和 Ceres 2.2。原项目学习笔记仍附在文末。ROS 2 接口参考社区移植。 [VINS-MONO-ROS2 Jazzy 源码](https://github.com/dongbo19/VINS-MONO-ROS2/tree/b83b9b67980b790c6481e75851c5956c80a63e9a)
