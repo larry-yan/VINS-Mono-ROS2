@@ -1,6 +1,6 @@
 # VINS-Mono-ROS2
 
-##文件说明
+## 文件说明
 
 [README.md](/F:/VINS-Mono-Learning-master/README.md) 顶部有 ROS 2 Jazzy 的编译和启动说明。
 
