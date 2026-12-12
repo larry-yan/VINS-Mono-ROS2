@@ -1,5 +1,6 @@
 # VINS-Mono-ROS2
 
+
 ## 文件说明
 
 [README.md](/F:/VINS-Mono-Learning-master/README.md) 顶部有 ROS 2 Jazzy 的编译和启动说明。
@@ -17,7 +18,7 @@
 
 ## ROS 2 Jazzy 启动
 
-此版本以 Ubuntu 24.04 和 ROS 2 Jazzy 为目标，使用 `ament_cmake`、OpenCV 4 和 Ceres 2.2。原项目学习笔记仍附在文末。ROS 2 接口参考社区移植。 [VINS-MONO-ROS2 Jazzy 源码](https://github.com/dongbo19/VINS-MONO-ROS2/tree/b83b9b67980b790c6481e75851c5956c80a63e9a)
+此版本使用 Ubuntu 24.04 和 ROS 2 Jazzy ，使用 `ament_cmake`、OpenCV 4 和 Ceres 2.2。原项目学习笔记仍附在文末。ROS 2 接口参考社区移植。 [VINS-MONO-ROS2 Jazzy 源码](https://github.com/dongbo19/VINS-MONO-ROS2/tree/b83b9b67980b790c6481e75851c5956c80a63e9a)
 
 ### 编译
 
